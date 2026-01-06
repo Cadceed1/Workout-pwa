@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #111;
+  color: white;
+  margin: 0;
+  padding: 20px;
+}
+
+.workout {
+  background: #222;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #0f9d58;
+  color: white;
+}
