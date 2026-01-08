@@ -13,12 +13,16 @@
 <h1>🏋️ Workout App</h1>
 
 <div class="tabs">
+  <button onclick="goHome()">🏠 Home</button>
   <button onclick="showWorkout('push')">Push</button>
   <button onclick="showWorkout('pull')">Pull</button>
   <button onclick="showWorkout('legs')">Legs</button>
 </div>
 
-<div id="workouts"></div>
+<div id="workouts">
+  <p>Select a workout day 👆</p>
+</div>
+
 
 <h3>⏱ Rest Timer</h3>
 <input type="number" id="restInput" value="60"> seconds  

@@ -33,3 +33,10 @@ body {
   width: 60px;
   border-radius: 8px;
 }
+.tabs {
+  margin-bottom: 10px;
+}
+
+.tabs button:first-child {
+  background: #444;
+}
