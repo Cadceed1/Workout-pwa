@@ -1,24 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Workout App</title>
-    <link rel="stylesheet" href="style.css"
-    <link rel="manifest" href="manifest.json"
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workout App</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
 </head>
 <body>
-    <h1>🏋️‍♂️ Workout App</h1>
-    <div class="Workout">
-        <h2>Push Day</h2>
-        <ul>
-            <li>Bench Press - 5x11</li>
-            <li>Shoulder Press - 3x11</li>
-            <li>Triceps Dips - Dips</li>
-        </ul>
-    </div>
-    <button onclick="startTimer ()">Start Reset Timer</button>
-    <p id="timer">60</p>
-    <script src="app.js"></script>
+
+<h1>🏋️ Workout App</h1>
+
+<div class="tabs">
+  <button onclick="showWorkout('push')">Push</button>
+  <button onclick="showWorkout('pull')">Pull</button>
+  <button onclick="showWorkout('legs')">Legs</button>
+</div>
+
+<div id="workouts"></div>
+
+<h3>⏱ Rest Timer</h3>
+<input type="number" id="restInput" value="60"> seconds  
+<br><br>
+<button onclick="startTimer()">Start Timer</button>
+<p id="timer"></p>
+
+<script src="app.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+
 </body>
 </html>

@@ -1,24 +1,35 @@
 body {
   font-family: Arial, sans-serif;
-  text-align: center;
   background: #111;
   color: white;
-  margin: 0;
-  padding: 20px;
+  text-align: center;
+  padding: 15px;
+}
+
+.tabs button {
+  margin: 5px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #0f9d58;
+  color: white;
 }
 
 .workout {
   background: #222;
   padding: 15px;
+  margin-top: 15px;
   border-radius: 10px;
-  margin: 20px 0;
+  text-align: left;
 }
 
-button {
-  padding: 15px;
-  font-size: 16px;
-  border: none;
+.exercise {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.exercise img {
+  width: 60px;
   border-radius: 8px;
-  background: #0f9d58;
-  color: white;
 }
